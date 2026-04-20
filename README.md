@@ -2,6 +2,8 @@
 
 A data analysis project exploring the [Chinook](https://github.com/lerocha/chinook-database) music store database using Python, SQLite, Pandas, and Matplotlib — all inside a Jupyter Notebook.
 
+**Project:** [roadmap.sh/projects/querying-sql-python](https://roadmap.sh/projects/querying-sql-python)
+
 ---
 
 ## Dataset
